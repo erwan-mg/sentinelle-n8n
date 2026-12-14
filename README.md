@@ -2,7 +2,7 @@
 
 Workflow n8n qui détecte les comportements suspects sur les comptes des employés d'une entreprise. Une même action ne pèse pas pareil selon l'historique de la personne : un **profil de confiance** module le score de risque donné par Gemini, et **un humain décide toujours** avant une sanction.
 
-![Le workflow Sentinelle dans l'éditeur n8n](images/workflow.png)
+![Le workflow Sentinelle dans l'éditeur n8n](workflow/workflow.png)
 
 ## Points clés
 
@@ -69,9 +69,8 @@ Dans n8n, associez ensuite vos identifiants Google Sheets, Google Docs, Gmail et
 
 | Dossier | Contenu |
 |---|---|
-| [`workflow/`](workflow/) | Le workflow au format `.workflow.ts` (SDK `@n8n/workflow-sdk`) |
+| [`workflow/`](workflow/) | Le workflow au format `.workflow.ts` (SDK `@n8n/workflow-sdk`) et sa capture d'écran |
 | [`skills/`](skills/) | Les 4 skills utilisées pour construire le workflow avec un agent IA : `n8ncli`, `doubt-driven-development`, `hostile-review`, `interview` |
-| [`images/`](images/) | La capture d'écran du workflow |
 
 ## Outils utilisés
 
